@@ -69,4 +69,4 @@ cd site && npm install && npm run build && npm test
 * Ad counts are for Google only. Site ranks come from the [Tranco](https://tranco-list.eu) list. Payment figures and the policy rate are from Bank Negara Malaysia, partly through [data.gov.my](https://data.gov.my).
 * The impact score is a judgement with a written rule, not a measurement.
 
-Independent work, not linked to the companies named here, and not financial advice. Built with an AI coding assistant. The code is under the [MIT licence](LICENSE). Names and trademarks belong to their owners.
+Independent work, not linked to the companies named here, and not financial advice. The code is under the [MIT licence](LICENSE). Names and trademarks belong to their owners.

@@ -95,7 +95,7 @@ def library():
     body = f"""<div class="wrap intro"><h1>The library</h1><p>{len(items)} short notes: who is who, what is going on, how to read an offer, what the words mean and how far each source can be trusted. Search first, ask later.</p></div>
 <section class="wrap"><form class="search" id="find" role="search"><label for="q">Search the notes</label><input type="search" id="q" placeholder="referral, RCS, Boost, how to date a change" autocomplete="off">
 <fieldset><legend class="sr">Kind of note</legend><div class="pick"><label><input type="radio" name="tag" value="" checked><span>All</span></label>{pick}</div></fieldset></form>
-<p class="count" id="count" role="status">{len(items)} notes</p><ul class="notes" id="notes">{''.join(items)}</ul><p id="none" hidden>Nothing found. Try one word, or a platform name.</p></section>
+<p class="count" id="count" role="status">{len(items)} notes</p><h2 class="sr">Notes</h2><ul class="notes" id="notes">{''.join(items)}</ul><p id="none" hidden>Nothing found. Try one word, or a platform name.</p></section>
 <section class="wrap finding"><div class="text"><h2>The market behind it</h2><p>Million transactions a month. E-money and DuitNow grew by {100 * (F['emoney']['h1_2026'] / F['emoney']['h1_2025'] - 1):.0f}% and {100 * (F['duitnow']['h1_2026'] / F['duitnow']['h1_2025'] - 1):.0f}% in the first half of 2026 against a year before.</p><p class="fine">Bank Negara Malaysia through data.gov.my, until June 2026.</p></div><div class="figure">{chart(C.market, 660)}</div></section>"""
     page("library", "Library", "A searchable knowledge base on Malaysian money apps: platform profiles, trends, guides, words and a register of sources.", body)
 

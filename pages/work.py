@@ -44,7 +44,7 @@ def changes():
 <label>Impact<select name="impact">{options([('5', '5 only'), ('4', '4 and 5'), ('3', '3 to 5')], 'All')}</select></label>
 <label class="grow">Search<input type="search" name="q" placeholder="referral, fee, loan"></label></form>
 <p class="count" id="count" role="status">{F['changes']} changes</p>
-<ul class="entries" id="log">{items}</ul><p id="none" hidden>No entry fits all of these. <button type="button" class="link" id="clear">Clear the filters</button></p></section>
+<h2 class="sr">The log</h2><ul class="entries" id="log">{items}</ul><p id="none" hidden>No entry fits all of these. <button type="button" class="link" id="clear">Clear the filters</button></p></section>
 <section class="wrap" id="compare"><div class="rule"><h2>Compare two versions</h2><p>Paste the terms from last month and the terms from today. The tool lists the numbers that changed first, because that is where the money is. Nothing leaves your browser.</p></div>
 <div class="diff"><label>Old text<textarea id="a" rows="9" spellcheck="false"></textarea></label><label>New text<textarea id="b" rows="9" spellcheck="false"></textarea></label></div>
 <p class="actions"><button type="button" id="run">Compare</button><button type="button" class="quiet" id="sample">Use an example</button></p>
@@ -81,7 +81,7 @@ def campaigns():
     banks = ("gxbank", "ryt", "aeon", "boost")
     top = max(v for w in banks for v in g[w].values())
     order = sorted(GOALS, key=lambda goal: -sum(g[w][goal] for w in banks))
-    cell = lambda v: f'<td style="--v:{(v / top) ** 1.3:.2f}"{" class=dark" if v / top > 0.9 else ""}>{v or "<span>0</span>"}</td>'  # noqa: E731
+    cell = lambda v: f'<td style="--v:{(v / top) ** 1.5:.2f}"{" class=dark" if v / top > 0.9 else ""}>{v or "<span>0</span>"}</td>'  # noqa: E731
     goals = "".join(f"<tr><th scope=row>{GOAL_WORDS[x]}</th>{''.join(cell(g[w][x]) for w in banks)}</tr>" for x in order)
     kinds = "".join(f"<tr><th scope=row>{n}</th>{''.join(f'<td class=plain>{k[w].get(i, 0)}</td>' for w in banks)}</tr>" for i, n in (("sure", "Sure reward"), ("chance", "Draw or contest"), ("rate", "Better rate")))
     all_ = {w: sum(g[w].values()) for w in banks}

@@ -1,0 +1,613 @@
+{
+ "read": "2026-12-25",
+ "pages": {
+  "https://gxbank.my/": {
+   "facts": [
+    "RM250,000",
+    "RM29.40",
+    "RM4.90",
+    "RM8",
+    "RM88"
+   ],
+   "words": 783,
+   "print": "83bf6bf7cda4cf26"
+  },
+  "https://gxbank.my/savings-account": {
+   "facts": [
+    "1 October 2024",
+    "2%",
+    "27 September 2023",
+    "30 days",
+    "RM0",
+    "RM20",
+    "RM250,000"
+   ],
+   "words": 957,
+   "print": "80caa012ff0d6113"
+  },
+  "https://gxbank.my/bonus-pocket": {
+   "facts": [
+    "2%",
+    "3.18%",
+    "3.80%",
+    "6 months",
+    "RM100,000",
+    "RM20,000",
+    "RM250,000"
+   ],
+   "words": 795,
+   "print": "86ccc2a3e2c0f547"
+  },
+  "https://gxbank.my/fixed-deposit": {
+   "facts": [
+    "100%",
+    "12 months",
+    "2%",
+    "3.80%",
+    "4%",
+    "6 months",
+    "RM10,000.00",
+    "RM10,401.50",
+    "RM100,000",
+    "RM2,000,000",
+    "RM250,000",
+    "RM401.50",
+    "RM50,000",
+    "RM500"
+   ],
+   "words": 1164,
+   "print": "fcd5845b5c754c1d"
+  },
+  "https://gxbank.my/debit-card": {
+   "facts": [
+    "0.1%",
+    "1%",
+    "RM0.01",
+    "RM250,000"
+   ],
+   "words": 1049,
+   "print": "e3c780e2cd813bba"
+  },
+  "https://gxbank.my/campaign-tnc": {
+   "facts": [
+    "0%",
+    "0.2%",
+    "01 November 2026",
+    "1 April 2025",
+    "1 April 2026",
+    "1 August 2026",
+    "1 December 2024",
+    "1 November 2026",
+    "1 October 2025",
+    "1%",
+    "1.5%",
+    "1.50%",
+    "10 December 2026",
+    "100%",
+    "11 August 2026",
+    "13 February 2026",
+    "13 February 2027",
+    "14 April 2025",
+    "14 August 2024",
+    "14 August 2025",
+    "14 February 2026",
+    "14 September 2025",
+    "15 December 2026",
+    "15 October 2026",
+    "16 March 2026",
+    "16 November 2026",
+    "19 July 2025",
+    "2.5%",
+    "24 June 2025",
+    "25 August 2026",
+    "26 August 2025",
+    "3 days",
+    "30 April 2025",
+    "30 June 2025",
+    "30 June 2027",
+    "30 September 2026",
+    "31 December 2025",
+    "31 December 2026",
+    "31 January 2026",
+    "31 May 2026",
+    "31 October 2025",
+    "5 August 2025",
+    "6 August 2025",
+    "6 May 2025",
+    "6 November 2024",
+    "6 November 2025",
+    "7 May 2025",
+    "RM1",
+    "RM1,000",
+    "RM10",
+    "RM10.00",
+    "RM100",
+    "RM125",
+    "RM128",
+    "RM15",
+    "RM20,000",
+    "RM3,000",
+    "RM30",
+    "RM300",
+    "RM388",
+    "RM5",
+    "RM5.00",
+    "RM6.90",
+    "RM600",
+    "RM8"
+   ],
+   "words": 2564,
+   "print": "a3d5bbb2c3b03720"
+  },
+  "https://gxbank.my/bizaccount": {
+   "facts": [
+    "1 April 2026",
+    "1%",
+    "1.50%",
+    "100%",
+    "2.50%",
+    "31 December 2026",
+    "RM0.01",
+    "RM150,000",
+    "RM250,000"
+   ],
+   "words": 1035,
+   "print": "d77504c4df5e76c4"
+  },
+  "https://gxbank.my/flexicredit": {
+   "facts": [
+    "1%",
+    "15 December 2026",
+    "24 months",
+    "3.78%",
+    "5 December 2026",
+    "6 months",
+    "6.45%",
+    "60 months",
+    "7.10%",
+    "RM0.00",
+    "RM1",
+    "RM1,500",
+    "RM10,000",
+    "RM100",
+    "RM125",
+    "RM150,000",
+    "RM250,000",
+    "RM448.17",
+    "RM500",
+    "RM756"
+   ],
+   "words": 1841,
+   "print": "4c52ddd1569f4a01"
+  },
+  "https://gxbank.my/campaign-1000000dreams-fcreferralrara": {
+   "facts": [
+    "16 March 2026",
+    "30 Jun 2027",
+    "30 June 2027",
+    "RM1,000",
+    "RM100",
+    "RM125",
+    "RM225",
+    "RM250,000"
+   ],
+   "words": 1270,
+   "print": "e2f50d7e471acc89"
+  },
+  "https://www.aeonbank.com.my/": {
+   "facts": [
+    "RM250,000"
+   ],
+   "words": 332,
+   "print": "8608f47752256219"
+  },
+  "https://www.aeonbank.com.my/deposit": {
+   "facts": [
+    "0.25%",
+    "3%",
+    "RM1",
+    "RM250,000"
+   ],
+   "words": 447,
+   "print": "eacda4dcaab32cb9"
+  },
+  "https://www.aeonbank.com.my/promotions/awareness": {
+   "facts": [
+    "28 February 2027",
+    "3%",
+    "3.08%",
+    "31 December 2026",
+    "31 March 2027",
+    "6 months",
+    "RM0",
+    "RM20",
+    "RM50K"
+   ],
+   "words": 349,
+   "print": "35b6766d91bf0c97"
+  },
+  "https://www.aeonbank.com.my/rewards/referral": {
+   "facts": [],
+   "words": 242,
+   "print": "f6f46b17422a03c1"
+  },
+  "https://www.aeonbank.com.my/debit-card": {
+   "facts": [
+    "28 February 2027"
+   ],
+   "words": 555,
+   "print": "414228f26da4b285"
+  },
+  "https://www.aeonbank.com.my/deposit/term-deposit": {
+   "facts": [
+    "3.08%",
+    "6 months",
+    "RM250,000"
+   ],
+   "words": 236,
+   "print": "bf2610c4dbeff657"
+  },
+  "https://www.aeonbank.com.my/rewards/neko-missions": {
+   "facts": [
+    "31 Mar 2027",
+    "RM20"
+   ],
+   "words": 199,
+   "print": "7cf47bd69d7ed7ce"
+  },
+  "https://www.rytbank.my/": {
+   "facts": [
+    "4%",
+    "6%",
+    "RM250,000",
+    "RM479"
+   ],
+   "words": 382,
+   "print": "3ad8d9f4828a436d"
+  },
+  "https://www.rytbank.my/savings-account": {
+   "facts": [
+    "1.95%",
+    "2.05%",
+    "30 days",
+    "4%",
+    "RM1",
+    "RM10",
+    "RM20,000",
+    "RM250,000"
+   ],
+   "words": 715,
+   "print": "66ea4d50bfb5028c"
+  },
+  "https://www.rytbank.my/referral": {
+   "facts": [
+    "3 November 2026",
+    "4%",
+    "RM10",
+    "RM50"
+   ],
+   "words": 507,
+   "print": "1e7f45f4781cadc5"
+  },
+  "https://www.rytbank.my/ryt-card": {
+   "facts": [
+    "1.2%",
+    "20%"
+   ],
+   "words": 577,
+   "print": "455c46c5c0002167"
+  },
+  "https://www.rytbank.my/campaign-terms-and-conditions": {
+   "facts": [
+    "1%",
+    "20%"
+   ],
+   "words": 289,
+   "print": "5fc93449811a9c3d"
+  },
+  "https://www.rytbank.my/ryt-promos": {
+   "facts": [
+    "1.2%",
+    "4%",
+    "RM1,000",
+    "RM100,000",
+    "RM12",
+    "RM150",
+    "RM20,000",
+    "RM25",
+    "RM250,000",
+    "RM5,000"
+   ],
+   "words": 290,
+   "print": "343308e1c9d02523"
+  },
+  "https://www.rytbank.my/bonus-interest-campaign": {
+   "facts": [
+    "1 February 2027",
+    "1.95%",
+    "17 June 2026",
+    "18 June 2026",
+    "2.05%",
+    "3 September 2026",
+    "30 November 2025",
+    "RM0.01",
+    "RM0.05",
+    "RM0.11",
+    "RM0.44",
+    "RM0.53",
+    "RM0.56",
+    "RM0.73",
+    "RM0.80",
+    "RM0.84",
+    "RM1,000",
+    "RM1.06",
+    "RM1.40",
+    "RM10,000",
+    "RM10.00",
+    "RM13,000",
+    "RM15,000",
+    "RM2,000",
+    "RM20,000",
+    "RM25,000",
+    "RM50,000",
+    "RM8,000"
+   ],
+   "words": 1939,
+   "print": "f2980cf35a557a97"
+  },
+  "https://myboost.co/": {
+   "facts": [
+    "10%",
+    "24 months",
+    "3 months",
+    "50%",
+    "6%",
+    "RM1,000",
+    "RM10"
+   ],
+   "words": 859,
+   "print": "7fcbfa142a1e9003"
+  },
+  "https://myboost.co/personal/promotions": {
+   "facts": [
+    "0%",
+    "1 Nov 2026",
+    "10%",
+    "12 Apr 2026",
+    "20 Sep 2026",
+    "24 months",
+    "28 Feb 2027",
+    "3 months",
+    "30 Jun 2026",
+    "30 Sep 2026",
+    "31 Aug 2026",
+    "31 Dec 2026",
+    "31 Mar 2027",
+    "31 May 2027",
+    "4 Jan 2026",
+    "4 Nov 2026",
+    "6%",
+    "RM10"
+   ],
+   "words": 693,
+   "print": "1010a0fa722afcb2"
+  },
+  "https://myboost.co/boost-bank": {
+   "facts": [
+    "24 months",
+    "3 months",
+    "3%",
+    "4%",
+    "6%",
+    "RM1",
+    "RM1.00"
+   ],
+   "words": 1102,
+   "print": "fdfceb1d13cf2626"
+  },
+  "https://www.setel.com/": {
+   "facts": [
+    "10%",
+    "RM10",
+    "RM610"
+   ],
+   "words": 2625,
+   "print": "98c958d67067ee2a"
+  },
+  "https://www.bigpayme.com/": {
+   "facts": [],
+   "words": 446,
+   "print": "c3188a95057e4882"
+  },
+  "https://www.tngdigital.com.my/": {
+   "facts": [
+    "14 days",
+    "6 months"
+   ],
+   "words": 1247,
+   "print": "2d59f1bc29f5cc97"
+  },
+  "https://www.tngdigital.com.my/promotions": {
+   "facts": [
+    "1 Dec 2026",
+    "12%",
+    "14 days",
+    "20 Nov 2026",
+    "23 Nov 2026",
+    "24 Nov 2026",
+    "28 Feb 2027",
+    "31 Dec 2026",
+    "31 Jan 2027",
+    "50%",
+    "6 Jan 2027",
+    "7 Dec 2026",
+    "8 Feb 2027",
+    "RM1,000",
+    "RM10",
+    "RM5",
+    "RM7"
+   ],
+   "words": 1163,
+   "print": "27ece62880be7b8e"
+  },
+  "https://gxbank.my/notices": {
+   "facts": [
+    "1 April 2026",
+    "1 August 2024",
+    "1 December 2024",
+    "1 December 2026",
+    "1 January 2025",
+    "1 July 2026",
+    "1 October 2024",
+    "1 October 2026",
+    "1 September 2025",
+    "1%",
+    "1.2%",
+    "10 December 2026",
+    "10 January 2025",
+    "100%",
+    "11 November 2025",
+    "12 December 2024",
+    "12 June 2024",
+    "12 June 2025",
+    "12 November 2025",
+    "13 August 2025",
+    "13 December 2024",
+    "13 February 2025",
+    "13 February 2026",
+    "13 February 2027",
+    "13 November 2024",
+    "13 November 2025",
+    "13 October 2026",
+    "14 April 2026",
+    "14 August 2025",
+    "14 February 2024",
+    "14 November 2024",
+    "14 September 2025",
+    "15 April 2024",
+    "15 August 2024",
+    "15 December 2026",
+    "15 June 2024",
+    "15 March 2026",
+    "15 May 2024",
+    "15%",
+    "16 October 2024",
+    "17 April 2025",
+    "17 December 2025",
+    "17 November 2025",
+    "18 August 2026",
+    "18 December 2026",
+    "19 December 2024",
+    "19 June 2025",
+    "2%",
+    "2.50%",
+    "20 December 2026",
+    "20 January 2026",
+    "21 April 2025",
+    "21 August 2026",
+    "21 February 2024",
+    "21 November 2025",
+    "22 April 2024",
+    "22 August 2025",
+    "22 March 2024",
+    "22 March 2025",
+    "22 May 2024",
+    "22 May 2025",
+    "22 September 2026",
+    "23 April 2024",
+    "23 December 2024",
+    "23 January 2024",
+    "23 September 2026",
+    "24 December 2024",
+    "24 July 2024",
+    "24 March 2026",
+    "24 November 2026",
+    "25 July 2025",
+    "25 March 2024",
+    "25 September 2024",
+    "26 August 2025",
+    "26 February 2024",
+    "26 June 2026",
+    "26 May 2026",
+    "27 February 2026",
+    "27 Feburary 2026",
+    "27 March 2025",
+    "27 May 2024",
+    "27 November 2025",
+    "27 October 2026",
+    "27 September 2023",
+    "28 April 2025",
+    "28 February 2026",
+    "28 July 2026",
+    "29 April 2026",
+    "29 February 2024",
+    "29 September 2026",
+    "3%",
+    "30 April 2026",
+    "30 December 2025",
+    "30 January 2026",
+    "30 June 2024",
+    "30 June 2025",
+    "30 June 2026",
+    "30 May 2024",
+    "30 May 2025",
+    "30 October 2025",
+    "30 September 2026",
+    "31 August 2025",
+    "31 December 2024",
+    "31 December 2026",
+    "31 December 2027",
+    "31 January 2025",
+    "31 July 2025",
+    "31 March 2025",
+    "31 March 2027",
+    "31 May 2025",
+    "31 May 2026",
+    "31 October 2025",
+    "4 August 2025",
+    "5 August 2025",
+    "5 February 2025",
+    "6 August 2025",
+    "6 January 2027",
+    "6 June 2024",
+    "6 March 2025",
+    "6 May 2025",
+    "6 May 2026",
+    "6 November 2025",
+    "6 November 2026",
+    "6 September 2024",
+    "6 months",
+    "7 August 2024",
+    "7 February 2024",
+    "7 May 2025",
+    "7 November 2024",
+    "8 February 2024",
+    "9 December 2024",
+    "9 March 2026",
+    "90 days",
+    "RM0.01",
+    "RM0.18",
+    "RM0.188",
+    "RM1",
+    "RM1,000",
+    "RM1,000,000,000.00",
+    "RM1.00",
+    "RM100",
+    "RM12.00",
+    "RM130",
+    "RM18.80",
+    "RM200",
+    "RM250",
+    "RM250,000",
+    "RM260",
+    "RM5",
+    "RM50",
+    "RM500",
+    "RM8",
+    "RM8.00"
+   ],
+   "words": 10939,
+   "print": "f1b448fce69e2090"
+  }
+ }
+}

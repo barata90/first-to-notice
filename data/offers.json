@@ -1,0 +1,125 @@
+{
+ "read": "2026-12-25",
+ "offers": [
+  {
+   "id": "gx-save",
+   "who": "gxbank",
+   "name": "GXBank savings",
+   "banner": 2.0,
+   "rule": "Nothing to do.",
+   "page": "gxbank.my/savings-account"
+  },
+  {
+   "id": "gx-pocket-3",
+   "who": "gxbank",
+   "name": "GXBank Bonus Pocket, 3 months",
+   "banner": 3.18,
+   "term": 3,
+   "after": 2.0,
+   "early": 2.0,
+   "rule": "Leave the money for 3 months. Leave early and the bonus is lost.",
+   "page": "gxbank.my/bonus-pocket"
+  },
+  {
+   "id": "gx-pocket-6",
+   "who": "gxbank",
+   "name": "GXBank Bonus Pocket, 6 months",
+   "banner": 3.8,
+   "term": 6,
+   "after": 2.0,
+   "early": 2.0,
+   "rule": "Leave the money for 6 months. Leave early and the bonus is lost.",
+   "page": "gxbank.my/bonus-pocket"
+  },
+  {
+   "id": "gx-fixed",
+   "who": "gxbank",
+   "name": "GXBank fixed deposit",
+   "banner": 4.0,
+   "term": 12,
+   "after": 2.0,
+   "early": 0.0,
+   "back": 0.01,
+   "back_max": 400,
+   "back_min": 20000,
+   "rule": "Lock it for 12 months. Leave early and all interest is lost. New money of RM20,000 or more gets 1% back, up to RM400, until 31 December.",
+   "page": "gxbank.my/fixed-deposit"
+  },
+  {
+   "id": "ryt",
+   "who": "ryt",
+   "name": "Ryt Bank Save Pocket",
+   "banner": 4.0,
+   "base": 2.05,
+   "cap": 20000,
+   "needs": "tasks",
+   "rule": "Pay with the card or a bill to fill a stamp card every 30 days. Only the first RM20,000 earns 4%.",
+   "page": "rytbank.my/savings-account"
+  },
+  {
+   "id": "aeon",
+   "who": "aeon",
+   "name": "AEON Bank Savings Pot",
+   "banner": 3.0,
+   "rule": "Move money into a Savings Pot. The promotion ends on 28 February 2027, and the normal rate is 0.25%. The sum assumes one more renewal.",
+   "page": "aeonbank.com.my/deposit"
+  },
+  {
+   "id": "boost",
+   "who": "boost",
+   "name": "Boost Bank TimeJar",
+   "banner": 6.0,
+   "term": 3,
+   "once": true,
+   "after": 2.0,
+   "early": 2.0,
+   "needs": "new",
+   "rule": "New money only, once, for 3 months. The page does not name a later rate, so later months count at 2%.",
+   "page": "myboost.co/boost-bank"
+  }
+ ],
+ "year": [
+  {
+   "name": "GXBank fixed deposit",
+   "banner": 4.0,
+   "pays": 1500,
+   "real": 5.0
+  },
+  {
+   "name": "GXBank Bonus Pocket, 6 months",
+   "banner": 3.8,
+   "pays": 1140,
+   "real": 3.8
+  },
+  {
+   "name": "Ryt Bank Save Pocket",
+   "banner": 4.0,
+   "pays": 1005,
+   "real": 3.35
+  },
+  {
+   "name": "GXBank Bonus Pocket, 3 months",
+   "banner": 3.18,
+   "pays": 954,
+   "real": 3.18
+  },
+  {
+   "name": "AEON Bank Savings Pot",
+   "banner": 3.0,
+   "pays": 900,
+   "real": 3.0
+  },
+  {
+   "name": "Boost Bank TimeJar",
+   "banner": 6.0,
+   "pays": 900,
+   "real": 3.0
+  },
+  {
+   "name": "GXBank savings",
+   "banner": 2.0,
+   "pays": 600,
+   "real": 2.0
+  }
+ ]
+}

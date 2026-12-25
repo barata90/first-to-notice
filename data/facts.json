@@ -1,0 +1,689 @@
+{
+ "today": "2026-12-25",
+ "changes": 57,
+ "platforms_web": 7,
+ "platforms_all": 11,
+ "by_dim": {
+  "Message": 8,
+  "Terms": 16,
+  "Product": 11,
+  "Campaign": 15,
+  "Journey": 7
+ },
+ "by_who": {
+  "gxbank": 21,
+  "bigpay": 2,
+  "aeon": 10,
+  "boost": 5,
+  "ryt": 12,
+  "setel": 6,
+  "tng": 1
+ },
+ "by_side": {
+  "neutral": 24,
+  "customer": 14,
+  "platform": 19
+ },
+ "terms_side": {
+  "customer": 6,
+  "platform": 10
+ },
+ "campaigns": 137,
+ "live_campaigns": 36,
+ "window_campaigns": 90,
+ "goals": {
+  "gxbank": {
+   "Save": 1,
+   "Spend": 5,
+   "Borrow": 9,
+   "Refer": 3,
+   "Join": 0,
+   "Protect": 2,
+   "Invest": 0,
+   "Business": 5,
+   "Engage": 1
+  },
+  "ryt": {
+   "Save": 2,
+   "Spend": 8,
+   "Borrow": 1,
+   "Refer": 3,
+   "Join": 5,
+   "Protect": 0,
+   "Invest": 2,
+   "Business": 0,
+   "Engage": 1
+  },
+  "aeon": {
+   "Save": 0,
+   "Spend": 13,
+   "Borrow": 0,
+   "Refer": 1,
+   "Join": 1,
+   "Protect": 1,
+   "Invest": 0,
+   "Business": 0,
+   "Engage": 0
+  },
+  "boost": {
+   "Save": 2,
+   "Spend": 10,
+   "Borrow": 7,
+   "Refer": 0,
+   "Join": 0,
+   "Protect": 2,
+   "Invest": 1,
+   "Business": 0,
+   "Engage": 4
+  }
+ },
+ "kinds": {
+  "gxbank": {
+   "sure": 14,
+   "chance": 9,
+   "rate": 3
+  },
+  "ryt": {
+   "rate": 3,
+   "chance": 3,
+   "sure": 16
+  },
+  "aeon": {
+   "sure": 15,
+   "chance": 1
+  },
+  "boost": {
+   "chance": 12,
+   "sure": 7,
+   "rate": 7
+  }
+ },
+ "gx_goals": {
+  "2024 H1": {
+   "Join": 1,
+   "Save": 2,
+   "Spend": 1,
+   "Refer": 2
+  },
+  "2024 H2": {
+   "Protect": 1,
+   "Join": 1,
+   "Borrow": 2,
+   "Spend": 6
+  },
+  "2025 H1": {
+   "Save": 1,
+   "Borrow": 3,
+   "Business": 3,
+   "Protect": 2,
+   "Join": 1,
+   "Spend": 1
+  },
+  "2025 H2": {
+   "Borrow": 3,
+   "Engage": 1,
+   "Spend": 3,
+   "Protect": 1,
+   "Refer": 1,
+   "Business": 2
+  },
+  "2026 H1": {
+   "Spend": 2,
+   "Borrow": 2,
+   "Refer": 2,
+   "Business": 1
+  },
+  "2026 H2": {
+   "Borrow": 6,
+   "Business": 2,
+   "Spend": 2,
+   "Engage": 1,
+   "Protect": 1,
+   "Save": 1
+  }
+ },
+ "extended": 32,
+ "shortened": 2,
+ "archived_pages": 6921,
+ "crawls": 36,
+ "release_notes": 275,
+ "apps": {
+  "gxbank": {
+   "notes": 25,
+   "useful": 11,
+   "since": "2026-01-27",
+   "rating": 4.2,
+   "ratings": 5104
+  },
+  "ryt": {
+   "notes": 25,
+   "useful": 8,
+   "since": "2026-04-13",
+   "rating": 4.8,
+   "ratings": 5667
+  },
+  "aeon": {
+   "notes": 25,
+   "useful": 1,
+   "since": "2026-07-06",
+   "rating": 3.2,
+   "ratings": 1117
+  },
+  "boost": {
+   "notes": 25,
+   "useful": 0,
+   "since": "2026-06-08",
+   "rating": 4.5,
+   "ratings": 56476
+  },
+  "tng": {
+   "notes": 25,
+   "useful": 8,
+   "since": "2026-06-25",
+   "rating": 4.8,
+   "ratings": 831203
+  },
+  "setel": {
+   "notes": 25,
+   "useful": 20,
+   "since": "2026-04-01",
+   "rating": 4.9,
+   "ratings": 168802
+  },
+  "bigpay": {
+   "notes": 25,
+   "useful": 5,
+   "since": "2025-09-17",
+   "rating": 3.8,
+   "ratings": 8682
+  },
+  "boostbank": {
+   "notes": 25,
+   "useful": 1,
+   "since": "2026-02-11",
+   "rating": 2.9,
+   "ratings": 597
+  },
+  "mae": {
+   "notes": 25,
+   "useful": 10,
+   "since": "2024-08-16",
+   "rating": 2.7,
+   "ratings": 25462
+  },
+  "shopeepay": {
+   "notes": 25,
+   "useful": 0,
+   "since": "2026-03-23",
+   "rating": 4.9,
+   "ratings": 81551
+  },
+  "kaf": {
+   "notes": 25,
+   "useful": 1,
+   "since": "2025-06-20",
+   "rating": 3.2,
+   "ratings": 243
+  }
+ },
+ "ryt": {
+  "lazy_before": 900,
+  "lazy_after": 615,
+  "busy_before": 1100,
+  "busy_after": 1005
+ },
+ "vendors": [
+  {
+   "vendor": "Braze",
+   "ads_90_days": 900,
+   "rank_dec_2025": 566,
+   "rank_dec_2026": 460,
+   "first_agent_claim": "2025-10-10",
+   "ai_per_1000_words": 8.1,
+   "last_seen": "2026-12-03"
+  },
+  {
+   "vendor": "Customer.io",
+   "ads_90_days": 700,
+   "rank_dec_2025": 2493,
+   "rank_dec_2026": 2141,
+   "first_agent_claim": "2026-04-14",
+   "ai_per_1000_words": 10.5,
+   "last_seen": "2026-12-02"
+  },
+  {
+   "vendor": "CleverTap",
+   "ads_90_days": 300,
+   "rank_dec_2025": 53499,
+   "rank_dec_2026": 26711,
+   "first_agent_claim": "2026-01-12",
+   "ai_per_1000_words": 3.5,
+   "last_seen": "2026-12-05"
+  },
+  {
+   "vendor": "OneSignal",
+   "ads_90_days": 200,
+   "rank_dec_2025": 931,
+   "rank_dec_2026": 1016,
+   "first_agent_claim": "",
+   "ai_per_1000_words": 9.1,
+   "last_seen": "2026-12-01"
+  },
+  {
+   "vendor": "Talon.One",
+   "ads_90_days": 86,
+   "rank_dec_2025": 454568,
+   "rank_dec_2026": 177230,
+   "first_agent_claim": "2026-02-17",
+   "ai_per_1000_words": 0.0,
+   "last_seen": "2026-12-04"
+  },
+  {
+   "vendor": "Airship",
+   "ads_90_days": 69,
+   "rank_dec_2025": 94101,
+   "rank_dec_2026": 89720,
+   "first_agent_claim": "2026-02-07",
+   "ai_per_1000_words": 9.3,
+   "last_seen": "2026-12-02"
+  },
+  {
+   "vendor": "Capillary",
+   "ads_90_days": 20,
+   "rank_dec_2025": 117781,
+   "rank_dec_2026": 106078,
+   "first_agent_claim": "",
+   "ai_per_1000_words": 5.3,
+   "last_seen": "2025-10-17"
+  },
+  {
+   "vendor": "MoEngage",
+   "ads_90_days": 10,
+   "rank_dec_2025": 1852,
+   "rank_dec_2026": 1810,
+   "first_agent_claim": "2025-11-10",
+   "ai_per_1000_words": 4.7,
+   "last_seen": "2026-12-03"
+  },
+  {
+   "vendor": "WebEngage",
+   "ads_90_days": 6,
+   "rank_dec_2025": 4955,
+   "rank_dec_2026": 4849,
+   "first_agent_claim": "2026-10-08",
+   "ai_per_1000_words": 8.0,
+   "last_seen": "2026-12-03"
+  },
+  {
+   "vendor": "Insider One",
+   "ads_90_days": 1,
+   "rank_dec_2025": 2431,
+   "rank_dec_2026": 2131,
+   "first_agent_claim": "2025-04-26",
+   "ai_per_1000_words": 2.5,
+   "last_seen": "2026-12-03"
+  },
+  {
+   "vendor": "Antavo",
+   "ads_90_days": 0,
+   "rank_dec_2025": 266346,
+   "rank_dec_2026": 178545,
+   "first_agent_claim": "2024-11-01",
+   "ai_per_1000_words": 13.4,
+   "last_seen": "2026-12-12"
+  }
+ ],
+ "vendor_ai": {
+  "CC-MAIN-2023-40": {
+   "n": 11,
+   "agent": 0,
+   "ai": 7,
+   "headline": 0,
+   "rcs": 0,
+   "whatsapp": 5
+  },
+  "CC-MAIN-2023-50": {
+   "n": 11,
+   "agent": 0,
+   "ai": 7,
+   "headline": 0,
+   "rcs": 0,
+   "whatsapp": 5
+  },
+  "CC-MAIN-2024-10": {
+   "n": 10,
+   "agent": 0,
+   "ai": 6,
+   "headline": 0,
+   "rcs": 0,
+   "whatsapp": 4
+  },
+  "CC-MAIN-2024-18": {
+   "n": 11,
+   "agent": 0,
+   "ai": 7,
+   "headline": 1,
+   "rcs": 0,
+   "whatsapp": 5
+  },
+  "CC-MAIN-2024-22": {
+   "n": 10,
+   "agent": 0,
+   "ai": 6,
+   "headline": 1,
+   "rcs": 0,
+   "whatsapp": 5
+  },
+  "CC-MAIN-2024-26": {
+   "n": 10,
+   "agent": 0,
+   "ai": 7,
+   "headline": 1,
+   "rcs": 0,
+   "whatsapp": 5
+  },
+  "CC-MAIN-2024-30": {
+   "n": 11,
+   "agent": 0,
+   "ai": 8,
+   "headline": 1,
+   "rcs": 0,
+   "whatsapp": 5
+  },
+  "CC-MAIN-2024-33": {
+   "n": 9,
+   "agent": 0,
+   "ai": 7,
+   "headline": 1,
+   "rcs": 0,
+   "whatsapp": 5
+  },
+  "CC-MAIN-2024-38": {
+   "n": 11,
+   "agent": 0,
+   "ai": 8,
+   "headline": 1,
+   "rcs": 0,
+   "whatsapp": 5
+  },
+  "CC-MAIN-2024-42": {
+   "n": 10,
+   "agent": 0,
+   "ai": 8,
+   "headline": 1,
+   "rcs": 0,
+   "whatsapp": 5
+  },
+  "CC-MAIN-2024-46": {
+   "n": 10,
+   "agent": 1,
+   "ai": 7,
+   "headline": 2,
+   "rcs": 1,
+   "whatsapp": 5
+  },
+  "CC-MAIN-2024-51": {
+   "n": 11,
+   "agent": 1,
+   "ai": 8,
+   "headline": 2,
+   "rcs": 1,
+   "whatsapp": 5
+  },
+  "CC-MAIN-2025-05": {
+   "n": 11,
+   "agent": 1,
+   "ai": 8,
+   "headline": 2,
+   "rcs": 1,
+   "whatsapp": 5
+  },
+  "CC-MAIN-2025-08": {
+   "n": 11,
+   "agent": 1,
+   "ai": 8,
+   "headline": 2,
+   "rcs": 1,
+   "whatsapp": 5
+  },
+  "CC-MAIN-2025-13": {
+   "n": 10,
+   "agent": 1,
+   "ai": 8,
+   "headline": 2,
+   "rcs": 2,
+   "whatsapp": 5
+  },
+  "CC-MAIN-2025-18": {
+   "n": 11,
+   "agent": 2,
+   "ai": 9,
+   "headline": 2,
+   "rcs": 3,
+   "whatsapp": 5
+  },
+  "CC-MAIN-2025-21": {
+   "n": 11,
+   "agent": 2,
+   "ai": 9,
+   "headline": 2,
+   "rcs": 3,
+   "whatsapp": 5
+  },
+  "CC-MAIN-2025-26": {
+   "n": 11,
+   "agent": 2,
+   "ai": 9,
+   "headline": 2,
+   "rcs": 5,
+   "whatsapp": 5
+  },
+  "CC-MAIN-2025-30": {
+   "n": 11,
+   "agent": 2,
+   "ai": 9,
+   "headline": 2,
+   "rcs": 5,
+   "whatsapp": 5
+  },
+  "CC-MAIN-2025-33": {
+   "n": 11,
+   "agent": 2,
+   "ai": 9,
+   "headline": 2,
+   "rcs": 5,
+   "whatsapp": 5
+  },
+  "CC-MAIN-2025-38": {
+   "n": 10,
+   "agent": 1,
+   "ai": 8,
+   "headline": 2,
+   "rcs": 4,
+   "whatsapp": 4
+  },
+  "CC-MAIN-2025-43": {
+   "n": 11,
+   "agent": 3,
+   "ai": 9,
+   "headline": 4,
+   "rcs": 5,
+   "whatsapp": 5
+  },
+  "CC-MAIN-2025-47": {
+   "n": 9,
+   "agent": 3,
+   "ai": 8,
+   "headline": 2,
+   "rcs": 4,
+   "whatsapp": 4
+  },
+  "CC-MAIN-2025-51": {
+   "n": 10,
+   "agent": 2,
+   "ai": 9,
+   "headline": 3,
+   "rcs": 5,
+   "whatsapp": 5
+  },
+  "CC-MAIN-2026-04": {
+   "n": 10,
+   "agent": 3,
+   "ai": 9,
+   "headline": 3,
+   "rcs": 5,
+   "whatsapp": 5
+  },
+  "CC-MAIN-2026-08": {
+   "n": 10,
+   "agent": 5,
+   "ai": 10,
+   "headline": 4,
+   "rcs": 6,
+   "whatsapp": 5
+  },
+  "CC-MAIN-2026-12": {
+   "n": 9,
+   "agent": 4,
+   "ai": 9,
+   "headline": 4,
+   "rcs": 5,
+   "whatsapp": 5
+  },
+  "CC-MAIN-2026-17": {
+   "n": 10,
+   "agent": 6,
+   "ai": 10,
+   "headline": 4,
+   "rcs": 6,
+   "whatsapp": 5
+  },
+  "CC-MAIN-2026-21": {
+   "n": 10,
+   "agent": 6,
+   "ai": 10,
+   "headline": 4,
+   "rcs": 6,
+   "whatsapp": 5
+  },
+  "CC-MAIN-2026-25": {
+   "n": 10,
+   "agent": 6,
+   "ai": 10,
+   "headline": 3,
+   "rcs": 6,
+   "whatsapp": 6
+  },
+  "CC-MAIN-2026-30": {
+   "n": 10,
+   "agent": 7,
+   "ai": 10,
+   "headline": 4,
+   "rcs": 6,
+   "whatsapp": 6
+  },
+  "CC-MAIN-2026-34": {
+   "n": 9,
+   "agent": 7,
+   "ai": 9,
+   "headline": 5,
+   "rcs": 6,
+   "whatsapp": 6
+  },
+  "CC-MAIN-2026-39": {
+   "n": 8,
+   "agent": 5,
+   "ai": 8,
+   "headline": 5,
+   "rcs": 6,
+   "whatsapp": 6
+  },
+  "CC-MAIN-2026-43": {
+   "n": 9,
+   "agent": 7,
+   "ai": 8,
+   "headline": 4,
+   "rcs": 7,
+   "whatsapp": 6
+  },
+  "CC-MAIN-2026-47": {
+   "n": 10,
+   "agent": 7,
+   "ai": 9,
+   "headline": 5,
+   "rcs": 7,
+   "whatsapp": 6
+  },
+  "CC-MAIN-2026-51": {
+   "n": 10,
+   "agent": 7,
+   "ai": 9,
+   "headline": 5,
+   "rcs": 7,
+   "whatsapp": 7
+  }
+ },
+ "vendor_now": {
+  "n": 11,
+  "agent": 7,
+  "headline": 6,
+  "rcs": 7,
+  "whatsapp": 7
+ },
+ "vendor_first": "CC-MAIN-2023-40",
+ "vendor_last": "CC-MAIN-2026-51",
+ "tng": {
+  "Travel and paying abroad": 99,
+  "Shops and entertainment": 49,
+  "Insurance": 31,
+  "Points and vouchers": 31,
+  "Invest and borrow": 29,
+  "Sending money home": 21,
+  "Bills and giving": 15,
+  "Transport and parking": 13
+ },
+ "tng_total": 288,
+ "pay_last": "2026-06-01",
+ "emoney": {
+  "tx_2019": 2090937340,
+  "tx_2025": 6372945482,
+  "rm_2019": 17628651712,
+  "rm_2025": 272548097245,
+  "h1_2025": 2923658558,
+  "h1_2026": 3863331766
+ },
+ "duitnow": {
+  "h1_2025": 2391159597,
+  "h1_2026": 3502824969
+ },
+ "player_ads": {
+  "gxbank": [
+   71,
+   20
+  ],
+  "ryt": [
+   26,
+   15
+  ],
+  "aeon": [
+   14,
+   7
+  ],
+  "tng": [
+   31,
+   21
+  ],
+  "boost": [
+   300,
+   0
+  ],
+  "bigpay": [
+   0,
+   0
+  ],
+  "setel": [
+   30,
+   null
+  ]
+ }
+}

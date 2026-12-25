@@ -1,0 +1,138 @@
+id,who,name,goal,mechanic,reward,kind,start,end,source,basis,days,live
+C001,gxbank,GX Rewards Experience,Spend,Cashback,"1% on card spending, no cap",sure,2023-11-06,2024-11-05,gxbank.my/docs/terms/GX Rewards Experience Campaign (T&C) (ENG) - eff 30 July.pdf,terms,366,0
+C002,gxbank,DuitNow ID reward,Join,Cash,RM5 for linking an ID,sure,2024-01-08,2024-11-05,gxbank.my/docs/terms/DuitNow ID Reward Campaign Terms & Conditions - ENG.pdf,terms,303,0
+C003,gxbank,Fund-in reward,Save,Cash,RM8 for adding RM88,sure,2024-01-08,2024-05-27,gxbank.my/docs/terms/Fund-In Reward Campaign Terms & Conditions (Updated as at 22 May 2024).pdf,terms,141,0
+C004,boost,Mydin cashback,Spend,Cashback,RM8 back,sure,2024-01-15,2024-02-26,myboost.co/personal/promotions,terms,43,0
+C005,boost,Dragon missions,Spend,Draw,RM888 a week,chance,2024-01-27,2024-02-23,myboost.co/personal/promotions,terms,28,0
+C006,boost,Raya missions,Spend,Draw,RM100 or an electric scooter,chance,2024-03-11,2024-04-28,myboost.co/personal/promotions,terms,49,0
+C007,gxbank,Cinema snacks,Spend,Gift,Free popcorn with RM50 of tickets,sure,2024-04-01,2024-09-30,gxbank.my/docs/terms/GXBank x GSC Campaign - eff 12 June 2024.pdf,terms,183,0
+C008,gxbank,Raya bonus interest,Save,Bonus rate,"2% extra on the first RM5,000",rate,2024-04-10,2024-05-09,gxbank.my/docs/terms/GX Raya Bonus Interest Campaign T&Cs_ENG (23042024).pdf,terms,30,0
+C009,boost,Premium wallet,Join,Draw,Win a laptop,chance,2024-04-15,2024-05-31,myboost.co/personal/promotions,terms,47,0
+C010,boost,Raya game,Engage,Draw,RM100 festive cash,chance,2024-04-23,2024-05-12,myboost.co/personal/promotions,terms,20,0
+C011,gxbank,Refer a friend,Refer,Cash,"RM8 for each friend, no cap",sure,2024-05-16,2024-07-31,gxbank.my/referral-campaign,terms,77,0
+C012,gxbank,Top referrers,Refer,Contest,"RM10,000 grand prize",chance,2024-06-03,2024-07-28,gxbank.my/top-referrers-campaign-faq,terms,56,0
+C013,gxbank,Fraud cover launch,Protect,Cashback,Reward on the RM1 basic plan,sure,2024-08-14,2024-11-13,gxbank.my/docs/terms/Cyber Fraud Protect Campaign (ENG).pdf,terms,92,0
+C014,gxbank,GrabPay link,Join,Voucher,Up to two RM4 food vouchers,sure,2024-09-11,2024-12-31,gxbank.my/campaign-grabpaywallet,terms,112,0
+C015,aeon,Savings Pot promotion,Save,Bonus rate,3.00% instead of 0.25%,rate,2024-09-18,2027-02-28,aeonbank.com.my/promotions/awareness,seen,894,1
+C016,aeon,Referral in points,Refer,Points,"1,800 points, worth RM9",sure,2024-10-04,2026-02-28,aeonbank.com.my/rewards/referral,seen,513,0
+C017,gxbank,FlexiCredit activation,Borrow,Cashback,RM20 for activating a credit limit,sure,2024-10-21,2025-03-31,gxbank.my/docs/terms/Retail-FlexiCredit-LimitActivation-RewardCampaign.pdf,terms,162,0
+C018,gxbank,GX Card rewards,Spend,Cashback,"0.1% at home, 1% overseas",sure,2024-11-06,2026-12-31,gxbank.my/debit-card,terms,786,1
+C019,gxbank,Grab rewards,Spend,Points,Up to 1.5 points a ringgit,sure,2024-11-06,2025-08-14,gxbank.my/docs/terms/GXBank x Grab Rewards Campaign Terms and Condition.pdf,terms,282,0
+C020,gxbank,QR Warrior,Spend,Cashback,RM5 after 5 QR payments of RM30,sure,2024-12-01,2025-01-31,gxbank.my/campaign-qrwarrior,terms,62,0
+C021,gxbank,Tauke cashback,Spend,Cashback,0.40% extra after 10 purchases,sure,2024-12-01,2025-01-31,gxbank.my/campaign-taukecashback,terms,62,0
+C022,gxbank,Travel points,Spend,Points,3 points a ringgit on Grab abroad,sure,2024-12-01,2026-05-31,gxbank.my/docs/terms/GX Card Travel GrabCoins Cashback Campaign Terms.pdf,terms,547,0
+C023,gxbank,Zalora year end,Spend,Discount,"18% off, up to RM30",sure,2024-12-01,2024-12-31,gxbank.my/campaign-zalorayearendspecial,terms,31,0
+C024,gxbank,FlexiCredit drawdown rewards,Borrow,Voucher,"RM60 in vouchers for a RM5,000 loan",sure,2024-12-09,2025-03-31,gxbank.my/docs/terms/Flexicredit Drawdown Rewards Campaign Terms and Conditions (ENG).pdf,terms,113,0
+C025,gxbank,New Year save,Save,Cash,RM3 or RM8 for an exact deposit,sure,2025-01-28,2025-02-28,gxbank.my/campaign-cny2025save,terms,32,0
+C026,gxbank,FlexiCredit preferred rate,Borrow,Lower price,"Lower loan rate, by invitation",rate,2025-02-20,2025-04-21,gxbank.my/docs/terms/FlexiCredit Preferred Rate Campaign Terms and Conditions (ENG).pdf,terms,61,0
+C027,gxbank,FlexiCredit 1/10/100%,Borrow,Draw,"1% back, and a draw for 100%",chance,2025-03-03,2025-04-30,gxbank.my/campaign-flexicreditcashback,terms,59,0
+C028,gxbank,Business early access,Business,Cash,RM88 for the first 200 firms,sure,2025-03-11,2025-06-30,gxbank.my/docs/terms/GX_Biz-Early_Access_Campaign-TnC-EN-(Mar2025).pdf,terms,112,0
+C029,gxbank,Fraud cover upgrade,Protect,Draw,Win a watch,chance,2025-04-01,2025-06-30,gxbank.my/campaign-cfppro,terms,91,0
+C030,gxbank,DuitNow ID registration,Join,Cash,RM8 for linking and keeping it 30 days,sure,2025-04-14,2025-12-31,gxbank.my/campaign-linkduitnowid,terms,262,0
+C031,aeon,Coffee stamps,Spend,Stamp card,RM10 off coffee,sure,2025-04-21,2025-05-31,aeonbank.com.my/promotions/awareness,seen,41,0
+C032,aeon,New customer drinks,Join,Gift,"Buy one, get one free",sure,2025-04-21,2025-04-30,aeonbank.com.my/promotions/awareness,seen,10,0
+C033,aeon,Term deposit promotion,Save,Bonus rate,3.08% for 6 months,rate,2025-04-21,2027-02-28,aeonbank.com.my/promotions/awareness,seen,679,1
+C034,gxbank,Grab merchants,Business,Credit,"RM300 ad credit, no QR fee",sure,2025-04-30,2026-01-31,gxbank.my/bizcampaign-grabmerchant,terms,277,0
+C035,gxbank,QR cashback,Spend,Cashback,"0.2% back, RM20 in total",sure,2025-05-06,2025-09-14,gxbank.my/docs/terms/GXBank QR Cashback Campaign Terms and Conditions (ENG).pdf,terms,132,0
+C036,aeon,Grocery points,Spend,Points,8 points a ringgit,sure,2025-06-20,2025-12-31,aeonbank.com.my/promotions/awareness,seen,195,0
+C037,gxbank,FlexiCredit tap to win,Borrow,Draw,Prize wheel for new borrowers,chance,2025-06-20,2025-07-19,gxbank.my/docs/terms/FlexiCredit Tap to Win Campaign Terms and Conditions (ENG).pdf,terms,30,0
+C038,gxbank,Business launch deposit,Business,Bonus rate,1.5% extra,rate,2025-06-23,2025-09-30,gxbank.my/docs/terms/GX Business Banking Launch Deposit Offer Campaign Terms and Conditions (ENG).pdf,terms,100,0
+C039,gxbank,Car insurance launch,Protect,Cashback,"RM20, plus RM10 with road tax",sure,2025-06-24,2025-10-31,gxbank.my/docs/terms/Car Insurance Launch Campaign (ENG).pdf,terms,130,0
+C040,gxbank,FlexiCredit daily 10%,Borrow,Draw,10% of the loan back for daily winners,chance,2025-07-01,2025-08-31,gxbank.my/campaign-fc10cashback,terms,62,0
+C041,gxbank,Pocket hack contest,Engage,Contest,RM100 for each of 10 winners,chance,2025-07-21,2025-08-11,gxbank.my/docs/terms/GX Account PocketHack Contest Terms and Conditions (ENG).pdf,terms,22,0
+C042,ryt,Overseas cashback,Spend,Cashback,"1.2%, no cap",sure,2025-08-18,2026-09-30,rytbank.my/foreign-cashback-campaign-terms-and-conditions,terms,409,0
+C043,gxbank,GrabCoins,Spend,Points,0.5 coins a ringgit,sure,2025-08-26,2026-08-25,gxbank.my/docs/terms/GXBank x GrabCoins Campaign (ENG).pdf,terms,365,0
+C044,gxbank,FlexiCredit double salary,Borrow,Draw,"Up to RM20,000 a week",chance,2025-09-01,2025-10-31,gxbank.my/campaign-fcdoublesalary,terms,61,0
+C045,gxbank,QR scan-a-thon,Spend,Cashback,"1% back, up to RM5",sure,2025-10-01,2026-01-31,gxbank.my/campaign-scanathon,terms,123,0
+C046,aeon,New customer drink,Join,Gift,A free drink,sure,2025-10-11,2025-11-30,aeonbank.com.my/promotions/awareness,seen,51,0
+C047,boost,Epic challenge 2,Engage,Contest,Social contest,chance,2025-10-28,2025-11-09,myboost.co/personal/promotions,terms,13,0
+C048,boost,Epic celebration,Spend,Draw,Monthly prizes for spending,chance,2025-11-01,2025-12-31,myboost.co/personal/promotions,terms,61,0
+C049,gxbank,Dreams: car insurance,Protect,Cashback,"From RM50, first 776 policies",sure,2025-11-04,2026-06-30,gxbank.my/campaign-1000000dreams-carinsurance,terms,239,0
+C050,gxbank,Dreams: card,Spend,Cashback,Up to RM5,sure,2025-11-04,2026-01-31,gxbank.my/campaign-1000000dreams-gxcard,terms,89,0
+C051,gxbank,Dreams: loan referral,Refer,Cash,RM50 for each friend who opens credit,sure,2025-11-04,2026-03-15,gxbank.my/docs/terms/FlexiCredit-Referral-Campaign-TNC-(ENG).pdf,terms,132,0
+C052,gxbank,Dreams: triple salary,Borrow,Draw,"Up to RM40,000 a week",chance,2025-11-04,2026-02-28,gxbank.my/campaign-1000000dreams-fctriplesalary,terms,117,0
+C053,boost,Travel data,Spend,Discount,Travel data offer,sure,2025-11-10,2026-06-30,myboost.co/personal/promotions,terms,233,0
+C054,boost,Epic challenge 3,Engage,Contest,Social contest,chance,2025-11-11,2025-11-23,myboost.co/personal/promotions,terms,13,0
+C055,boost,BoostUP jar,Save,Bonus rate,4% if you spend RM500 a month,rate,2025-11-17,2026-11-17,myboost.co/personal/promotions,terms,366,0
+C056,boost,Epic challenge 4,Engage,Contest,Social contest,chance,2025-11-24,2025-12-07,myboost.co/personal/promotions,terms,14,0
+C057,gxbank,Business 3% daily,Business,Bonus rate,2% extra,rate,2025-11-27,2026-03-31,gxbank.my/docs/terms/GXBank 1000000 Malaysian Dreams_GX Business Banking 3_0 Daily Interest Campaign TNC (ENG).pdf,terms,125,0
+C058,gxbank,"Business loan, first month free",Business,Lower price,First month's interest back,rate,2025-11-27,2026-03-31,gxbank.my/bizcampaign-flexiloanfirstmonthnointerest,terms,125,0
+C059,ryt,"Bonus interest, first version",Save,Bonus rate,"1% extra on RM20,000, with tasks",rate,2025-12-01,2026-06-17,rytbank.my/bonus-interest-campaign-20251201,terms,199,0
+C060,boost,Epic challenge 5,Engage,Contest,Social contest,chance,2025-12-08,2025-12-21,myboost.co/personal/promotions,terms,14,0
+C061,boost,Epic challenge 6,Engage,Contest,Social contest,chance,2025-12-22,2026-01-04,myboost.co/personal/promotions,terms,14,0
+C062,boost,UnionPay travel,Spend,Reward,Rewards for paying abroad,sure,2025-12-29,2026-06-30,myboost.co/personal/promotions,terms,184,0
+C063,boost,Smart spending,Spend,Draw,"Up to RM60 back, 888 prizes",chance,2026-01-12,2026-02-22,myboost.co/personal/promotions,terms,42,0
+C064,boost,Share trading,Invest,Reward,Offer with a trading partner,sure,2026-01-26,2026-03-31,myboost.co/personal/promotions,terms,65,0
+C065,gxbank,Comeback booster,Spend,Cashback,3% on card and QR in shops,sure,2026-02-01,2026-04-30,gxbank.my/campaign-comeback-gxcard-qr,terms,89,0
+C066,aeon,Grocery cashback,Spend,Cashback,Up to RM30,sure,2026-02-06,2026-04-15,aeonbank.com.my/promotions/awareness,seen,69,0
+C067,aeon,QR stamps,Spend,Stamp card,RM5 for QR payments of RM20,sure,2026-02-06,2026-05-15,aeonbank.com.my/promotions/awareness,seen,99,0
+C068,aeon,Sign-up bonus,Join,Cash,RM20 for activating,sure,2026-02-06,2026-02-28,aeonbank.com.my/promotions/awareness,seen,23,0
+C069,ryt,"Referral, Raya",Refer,Random cash,Up to RM99 for each side,chance,2026-02-12,2026-05-20,rytbank.my/referral,terms,98,0
+C070,gxbank,FlexiCredit re-engage,Borrow,Cashback,RM20 for activating credit,sure,2026-02-20,2026-03-20,gxbank.my/docs/terms/FlexiCredit Re-Engage Campaign TNC EN.pdf,terms,29,0
+C071,boost,Boost Raya,Spend,Draw,Weekly gold or cash,chance,2026-02-23,2026-04-12,myboost.co/personal/promotions,terms,49,0
+C072,gxbank,FlexiCredit 100% back,Borrow,Draw,One loan paid back each week,chance,2026-03-02,2026-06-30,gxbank.my/campaign-1000000dreams-fc100cashback,terms,121,0
+C073,aeon,"Coffee stamps, again",Spend,Stamp card,RM10 coffee voucher,sure,2026-03-12,2026-04-30,aeonbank.com.my/promotions/awareness,seen,50,0
+C074,aeon,Referral in cash,Refer,Cash,RM5 for each friend,sure,2026-03-12,2026-11-30,aeonbank.com.my/promotions/awareness,seen,264,0
+C075,boost,Car cover,Protect,Cashback,10% back,sure,2026-03-13,2026-12-31,myboost.co/personal/promotions,terms,294,1
+C076,gxbank,Business loan referral,Refer,Cash,RM125 for each side,sure,2026-03-16,2027-06-30,gxbank.my/campaign-1000000dreams-fcreferralrara,terms,472,1
+C077,gxbank,Loan referral,Refer,Cash,RM100 for each side,sure,2026-03-16,2027-06-30,gxbank.my/campaign-1000000dreams-fcreferralrara,terms,472,1
+C078,boost,Travel cover,Protect,Gift,Free RM10 travel data,sure,2026-03-18,2026-12-31,myboost.co/personal/promotions,terms,289,1
+C079,ryt,Jewellery partner,Spend,Discount,15% off,sure,2026-03-20,2026-12-31,rytbank.my/beondiamond-terms-and-conditions,terms,287,1
+C080,gxbank,Business rate extension,Business,Bonus rate,1.5% extra,rate,2026-04-01,2026-09-30,gxbank.my/docs/terms/GX Business Banking 1.0-plus-1.50 Biz Account Rate Extension Campaign TNC (ENG).pdf,terms,183,0
+C081,gxbank,Travel data,Spend,Credit,First travel SIM returned as credit,sure,2026-04-15,2026-10-15,gxbank.my/campaign-firstyesim,terms,184,0
+C082,ryt,Telco stores,Spend,Cashback,RM5 on the first payment,sure,2026-04-16,,rytbank.my/yes-cashback-campaign-terms-and-conditions,terms,,1
+C083,aeon,Free accident cover,Protect,Gift,6 months free for new customers,sure,2026-04-22,2026-12-31,aeonbank.com.my/promotions/awareness,seen,254,1
+C084,ryt,Card fee back,Join,Cashback,RM12 for ordering a card,sure,2026-04-23,2026-05-31,rytbank.my/card-order-fee-cashback-terms-and-conditions,terms,39,0
+C085,ryt,Water bill,Spend,Cashback,RM3 a month,sure,2026-04-27,2026-07-26,rytbank.my/ranhill-cashback-campaign-terms-and-conditions,terms,91,0
+C086,ryt,Bus rides,Spend,Cashback,Up to RM4.50,sure,2026-04-28,2026-07-27,rytbank.my/causewaylink-cashback-campaign-terms-and-conditions,terms,91,0
+C087,boost,PayFlex welcome,Borrow,Cashback,RM10 back and 0% profit rate,sure,2026-05-01,2026-09-30,myboost.co/personal/promotions,terms,153,0
+C088,aeon,Shopping stamps,Spend,Stamp card,Shopping vouchers,sure,2026-05-20,2026-08-31,aeonbank.com.my/promotions/awareness,seen,104,0
+C089,aeon,Sports stamps,Spend,Stamp card,Sports shop vouchers,sure,2026-05-20,2026-11-30,aeonbank.com.my/promotions/awareness,seen,195,0
+C090,aeon,Travel data stamps,Spend,Stamp card,15% off travel data,sure,2026-05-20,2026-08-31,aeonbank.com.my/promotions/awareness,seen,104,0
+C091,ryt,Referral with a task,Refer,Random cash,Up to RM50 for each side,chance,2026-05-21,2026-11-02,rytbank.my/referral-terms-and-conditions-archived,terms,166,0
+C092,ryt,Invest bonus,Invest,Bonus rate,1% extra for 90 days,rate,2026-05-28,2026-12-31,rytbank.my/ryt-invest-campaign-terms-and-conditions-updated,terms,218,1
+C093,aeon,Juice stamps,Spend,Stamp card,Juice voucher,sure,2026-06-14,2026-10-15,aeonbank.com.my/promotions/awareness,seen,124,0
+C094,ryt,"Bonus interest, second version",Save,Bonus rate,"1.95% extra on RM20,000, with tasks",rate,2026-06-18,2027-02-01,rytbank.my/bonus-interest-campaign-updated,terms,229,1
+C095,boost,PayFlex electricity,Borrow,Lower price,0% profit rate on bills,rate,2026-07-01,2026-08-31,myboost.co/personal/promotions,terms,62,0
+C096,gxbank,Win gold every day,Borrow,Draw,1 g of gold each day,chance,2026-07-01,2026-07-31,gxbank.my/campaign-fc-wingoldeveryday,terms,31,0
+C097,ryt,Home appliance partner,Spend,Discount,Partner offer,sure,2026-07-01,2026-09-06,rytbank.my/skmagic-terms-and-conditions,terms,68,0
+C098,ryt,Order a card,Join,Voucher,RM12 shopping voucher,sure,2026-07-21,2026-09-30,rytbank.my/ryt-card-order-shopee-terms-and-conditions,terms,72,0
+C099,ryt,Groups,Engage,Voucher,Food delivery vouchers,sure,2026-07-22,2026-10-21,rytbank.my/ryt-groups-reward-campaign-terms-and-conditions,terms,92,0
+C100,boost,PayFlex phone bill,Borrow,Lower price,0% profit rate on bills,rate,2026-08-01,2026-08-31,myboost.co/personal/promotions,terms,31,0
+C101,gxbank,Golden business rewards,Business,Cash,RM128 and a chance of gold,sure,2026-08-01,2026-09-30,gxbank.my/bizcampaign-golden-biz-rewards-merdeka-edition,terms,61,0
+C102,gxbank,Merdeka QR,Spend,Cashback,RM6.90 after 5 payments,sure,2026-08-01,2026-09-30,gxbank.my/campaign-merdeka-qr,terms,61,0
+C103,gxbank,"Win gold, Merdeka",Borrow,Draw,1 g of gold each day,chance,2026-08-01,2026-09-30,gxbank.my/campaign-fc-wingoldeveryday-merdekaedition,terms,61,0
+C104,boost,Local heroes,Spend,Draw,Merdeka rewards,chance,2026-08-17,2026-09-20,myboost.co/personal/promotions,terms,35,0
+C105,boost,PayFlex groceries,Borrow,Lower price,0% profit rate on groceries,rate,2026-09-01,2026-11-04,myboost.co/personal/promotions,terms,65,0
+C106,aeon,Google Pay cashback,Spend,Cashback,"3%, up to RM30",sure,2026-09-10,2026-10-31,aeonbank.com.my/promotions/awareness,seen,52,0
+C107,aeon,Merdeka QR draw,Spend,Draw,RM31 for 69 winners a week,chance,2026-09-10,2026-09-27,aeonbank.com.my/promotions/awareness,seen,18,0
+C108,boost,A year of groceries,Spend,Draw,Win groceries for a year,chance,2026-09-10,2026-11-04,myboost.co/personal/promotions,terms,56,0
+C109,ryt,Phone purchase,Spend,Cashback,Up to 4%,sure,2026-09-12,,rytbank.my/yes-device-cashback-campaign-terms-and-conditions,terms,,1
+C110,gxbank,Gold coin contest,Engage,Contest,Gold coin for 5 winners,chance,2026-09-16,2026-09-30,gxbank.my/docs/terms/GX Limited Edition Gold Coin Giveaway Contest Terms and Conditions (ENG).pdf,terms,15,0
+C111,boost,"PayFlex welcome, again",Borrow,Cashback,RM10 back and 0% profit rate,sure,2026-10-01,2026-12-31,myboost.co/personal/promotions,terms,92,1
+C112,gxbank,"Win gold, 10.10",Borrow,Draw,"1 g each day, one 10 g bar",chance,2026-10-01,2026-10-31,gxbank.my/campaign-fc-wingoldeveryday-october,terms,31,0
+C113,ryt,Jersey partner,Spend,Discount,20% off,sure,2026-10-01,2027-03-31,rytbank.my/pestle-mortar-terms-and-conditions,terms,182,1
+C114,boost,Ninth birthday,Spend,Draw,"Up to RM9 back, weekly vouchers",chance,2026-10-05,2026-11-01,myboost.co/personal/promotions,terms,28,0
+C115,aeon,Chicken stamps,Spend,Stamp card,RM10 food voucher,sure,2026-10-06,2026-12-31,aeonbank.com.my/promotions/awareness,seen,87,1
+C116,aeon,Frozen yogurt stamps,Spend,Stamp card,RM10 dessert voucher,sure,2026-10-06,2026-12-31,aeonbank.com.my/promotions/awareness,seen,87,1
+C117,ryt,Apple Pay,Spend,Cashback,"RM5, six times",sure,2026-10-16,2026-12-15,rytbank.my/apple-pay-cashback-campaign-terms-and-conditions,terms,61,0
+C118,ryt,Activate an account,Join,Voucher,RM5 shopping voucher,sure,2026-10-27,2026-11-30,rytbank.my/ryt-activation-rm5-shopee-campaign-terms-and-conditions,terms,35,0
+C119,boost,PayFlex 0%,Borrow,Lower price,0% profit rate,rate,2026-11-01,2027-03-31,myboost.co/personal/promotions,terms,151,1
+C120,gxbank,Anniversary QR,Spend,Cashback,RM5 after 10 payments,sure,2026-11-01,2026-12-31,gxbank.my/campaign-gxversary-qr,terms,61,1
+C121,gxbank,Business loan cash,Business,Cash,"RM600 for a first loan, RM388 for a repeat",sure,2026-11-01,2026-12-31,gxbank.my/bizcampaign-gx-biz-flexiloan-cash-reward-campaign,terms,61,1
+C122,gxbank,"Fraud cover, win a watch",Protect,Draw,Win a watch,chance,2026-11-01,2026-12-31,gxbank.my/campaign-cfp-winanapplewatch-gxversary,terms,61,1
+C123,gxbank,"Win gold, anniversary",Borrow,Draw,"Daily gold, one 10 g bar",chance,2026-11-01,2026-12-31,gxbank.my/campaign-fc-wingoldeveryday-gxversary,terms,61,1
+C124,boost,Year-end bonanza,Spend,Draw,"Up to RM10 back, RM1,000 or gold",chance,2026-11-02,2026-12-31,myboost.co/personal/promotions,terms,60,1
+C125,ryt,Referral with groups,Refer,Random cash,Up to RM50 for each side,chance,2026-11-03,,rytbank.my/referral,terms,,1
+C126,aeon,Free parking,Spend,Gift,2 hours with the plastic card,sure,2026-11-06,2027-02-28,aeonbank.com.my/promotions/awareness,seen,115,1
+C127,boost,Football trip,Spend,Draw,A trip to Madrid,chance,2026-11-06,2027-02-28,myboost.co/boost-bank,terms,115,1
+C128,ryt,Add card to Apple Wallet,Join,Voucher,RM12 shopping voucher,sure,2026-11-10,2026-12-31,rytbank.my/ryt-card-apple-wallet-shopee-campaign-terms-and-conditions,terms,52,1
+C129,ryt,Add card to Google Wallet,Join,Voucher,RM12 shopping voucher,sure,2026-11-10,2026-12-31,rytbank.my/ryt-card-google-wallet-shopee-campaign-terms-and-conditions,terms,52,1
+C130,ryt,Invest vouchers,Invest,Voucher,Up to RM150 in vouchers,sure,2026-11-10,2027-01-15,rytbank.my/ryt-invest-shopee-campaign-terms-and-conditions,terms,67,1
+C131,ryt,Raise your credit limit,Borrow,Voucher,RM25 shopping voucher,sure,2026-11-10,2026-12-31,rytbank.my/ryt-credit-upsize-shopee-campaign-terms-and-conditions,terms,52,1
+C132,boost,PayFlex Device+,Borrow,Lower price,0% for the first 3 months,rate,2026-11-11,2027-05-31,myboost.co/personal/promotions,terms,202,1
+C133,gxbank,"FlexiCredit tap to win, year end",Borrow,Draw,"RM5 to RM1,000",chance,2026-11-16,2026-12-31,gxbank.my/docs/terms/FlexiCredit Tap to Win (Year-End Edition) Campaign Terms and Conditions (ENG).pdf,terms,46,1
+C134,boost,6% TimeJar,Save,Bonus rate,6% for 3 months on new money,rate,2026-12-07,2027-02-28,myboost.co,terms,84,1
+C135,gxbank,Fixed deposit 12.12,Save,Cashback,"1% back, up to RM400",sure,2026-12-10,2026-12-31,gxbank.my/campaign-tnc,terms,22,1
+C136,gxbank,FlexiCredit on-time repayment,Borrow,Cashback,RM15 for invited borrowers who repay on time,sure,2026-12-15,2026-12-31,gxbank.my/campaign-tnc,terms,17,1
+C137,aeon,Online grocery stamps,Spend,Stamp card,RM20 voucher after 6 orders,sure,2026-12-25,2027-03-31,aeonbank.com.my/promotions/awareness,seen,97,1

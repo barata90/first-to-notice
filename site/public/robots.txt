@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://first-to-notice.vercel.app/sitemap.xml

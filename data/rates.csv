@@ -1,0 +1,21 @@
+who,kind,date,rate,condition,source
+gxbank,Base,2024-01-01,3.0,Every balance,GX-01
+gxbank,Base,2024-10-01,2.0,Every balance,GX-01
+gxbank,Best,2024-01-01,3.0,Every balance,GX-01
+gxbank,Best,2024-10-01,2.0,Every balance,GX-01
+gxbank,Best,2025-09-11,3.18,Leave it 3 months,GX-10
+gxbank,Best,2025-12-15,4.0,Leave it 3 months,GX-10
+gxbank,Best,2026-03-27,3.55,Leave it 6 months,GX-12
+gxbank,Best,2026-08-07,3.7,Leave it 6 months,GX-13
+gxbank,Best,2026-10-16,3.8,Leave it 6 months,GX-13
+gxbank,Best,2026-11-18,4.0,Fixed for 12 months,GX-14
+ryt,Base,2025-04-17,3.0,Every balance,RY-01
+ryt,Base,2026-06-18,2.05,Every balance,RY-01
+ryt,Best,2025-04-17,3.0,Every balance,RY-01
+ryt,Best,2025-09-07,4.0,"Monthly tasks, first RM20,000",RY-01
+aeon,Best,2024-06-12,3.88,Launch offer,AE-01
+aeon,Best,2024-09-18,3.0,Money in a Savings Pot,AE-01
+aeon,Base,2024-09-18,0.88,Everyday account,AE-03
+aeon,Base,2026-10-05,0.25,Everyday account,AE-03
+boost,Best,2025-11-17,4.0,Spend RM500 a month,BO-04
+boost,Best,2026-12-07,6.0,"New money, 3 months",BO-01

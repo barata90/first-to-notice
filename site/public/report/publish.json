@@ -1,0 +1,9 @@
+{
+  "report": "data/watch.nusabi.json",
+  "title": "First to Notice, live dashboard",
+  "lang": "en",
+  "home": {
+    "label": "Back to the site",
+    "href": "/"
+  }
+}

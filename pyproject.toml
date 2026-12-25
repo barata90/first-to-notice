@@ -1,0 +1,23 @@
+[project]
+name = "first-to-notice"
+version = "1.0.0"
+description = "A dated watch on Malaysian wallets and digital banks: what changed, who it helps, what to do next"
+requires-python = ">=3.12"
+dependencies = ["beautifulsoup4", "lxml", "pypdfium2"]
+
+[project.optional-dependencies]
+reports = ["openpyxl", "pandas", "pyarrow", "playwright"]
+dev = ["pytest", "ruff"]
+
+[tool.setuptools]
+packages = ["watch", "nusabi", "reports", "pages"]
+
+[tool.ruff]
+line-length = 200
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B"]
+ignore = ["E501", "E731", "UP031"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

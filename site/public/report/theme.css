@@ -1,0 +1,5 @@
+/* The look of First to Notice for the reader of NusaBI. */
+@font-face { font-family: 'Schibsted Grotesk'; src: url('/fonts/schibsted-grotesk-latin-wght-normal.woff2') format('woff2'); font-weight: 400 900; font-display: swap; }
+:root { --accent: #1d3f8f; --accent-text: #1d3f8f; --accent-soft: #e4f1f8; --selected: #1d3f8f1a; --focus: #1d5fbf; --text-primary: #14264d; --text-secondary: #42527a; --text-muted: #64719a; --border: #dbe6ef; --border-strong: #b9cbdb; --mark: #d7301f; --mark-soft: #fde5e1; --surface-2: #eef6fa; --reader-head: #a9d8ec; --reader-ink: #14264d; }
+body, .reader { font-family: 'Schibsted Grotesk', system-ui, sans-serif; }
+.reader .tabular-nums { font-variant-numeric: normal; }

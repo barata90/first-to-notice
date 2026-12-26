@@ -26,7 +26,7 @@ A dated watch on eleven Malaysian wallets and digital banks, and on eleven vendo
 | [`watch/`](watch) | The sources, the log, the campaigns, the partner profiles, the savings rules, and the scripts that collect, build, verify and run every week |
 | [`data/`](data) | The tables: 57 changes with their evidence, 137 campaigns, rates, release notes, vendor pages, payment figures |
 | [`reports/`](reports) | The generators of the Excel tracker, the two PDFs, the slides and the charts |
-| [`nusabi/`](nusabi) | The dashboard for [NusaBI](https://nusabi.vercel.app), the business intelligence tool I built: eight tables, 17 measures, five pages. The reading mode, the timeline and the before-and-after list are new, and [`reader.patch`](nusabi/reader.patch) holds their source |
+| [`nusabi/`](nusabi) | The dashboard for [NusaBI](https://github.com/barata90/NusaBI), the business intelligence tool I built: eight tables, 17 measures, five pages. The reading mode, the timeline and the before-and-after list are new, and [`reader.patch`](nusabi/reader.patch) holds their source |
 | [`pages/`](pages), [`site/`](site) | The website without a framework, with a calculator, a comparison tool and a searchable library |
 | [`drafts/`](drafts) | What the Monday run found, waiting for a person to check |
 | [`tests/`](tests), [`site/tests/`](site/tests) | The figures in the text against the data, the browser calculator against the Python code, the Excel file against both |

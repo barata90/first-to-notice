@@ -138,13 +138,14 @@ def pack(id_, frame):
 
 
 def measures():
+    """+ 0 on what the cards count: an empty selection says 0 instead of (Blank)."""
     rows = [
-        ("n_changes", "Changes", "changes", "COUNTROWS(Changes)", INT, "Entries in the log."),
+        ("n_changes", "Changes", "changes", "COUNTROWS(Changes) + 0", INT, "Entries in the log."),
         ("n_big", "High impact", "changes", "CALCULATE([Changes], Changes[Impact] >= 4)", INT, "Impact 4 or 5."),
         ("n_worse", "Terms that got worse for customers", "changes", 'CALCULATE([Changes], Changes[Kind] = "Terms", Changes[Favours] = "Platform")', INT, "Changes of terms that favour the platform."),
         ("n_terms", "Changes of terms", "changes", 'CALCULATE([Changes], Changes[Kind] = "Terms")', INT, ""),
-        ("n_camp", "Campaigns started", "campaigns", "COUNTROWS(Campaigns)", INT, "By start date."),
-        ("n_live", "Running now", "campaigns", "SUM(Campaigns[Running])", INT, f"On {TODAY}."),
+        ("n_camp", "Campaigns started", "campaigns", "COUNTROWS(Campaigns) + 0", INT, "By start date."),
+        ("n_live", "Running now", "campaigns", "SUM(Campaigns[Running]) + 0", INT, f"On {TODAY}."),
         ("best", "Best advertised rate, %", "rates", "AVERAGE(Rates[Best rate])", RATE, "The number on the banner, with its condition."),
         ("base", "Rate without conditions, %", "rates", "AVERAGE(Rates[Base rate])", RATE, "What a balance earns when the customer does nothing."),
         ("pages", "Homepages", "words", "SUM('Vendor words'[Homepages])", INT, "Out of 11 vendors, latest archived copy."),

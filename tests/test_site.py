@@ -72,6 +72,13 @@ def test_library_and_method():
     assert "20 offers end on the same day" in REPORTS
 
 
+def test_the_links_to_nusabi_open_without_an_account():
+    """nusabi.vercel.app asks for a Vercel sign-in, so the README and the site link to the code on GitHub."""
+    for file in (ROOT / "README.md", *PUBLIC.glob("*.html")):
+        assert "nusabi.vercel.app" not in file.read_text(), file.name
+    assert 'href="https://github.com/barata90/NusaBI"' in (PUBLIC / "method.html").read_text()
+
+
 def test_plain_style():
     """The house rules for text: no dashes as commas, no arrows, no middle dots, no filler."""
     for page in (HOME, CHANGES, CAMPAIGNS, PARTNERS, REPORTS, LIBRARY, METHOD):

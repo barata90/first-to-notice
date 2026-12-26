@@ -87,3 +87,17 @@ def test_a_filter_can_be_used_with_the_mouse_alone(tab, base, name, id):
     press(tab, tab.locator(f"[data-visual-id={id}]").get_by_role("button", name="Clear selection"))
     tab.locator(f"[data-visual-id={id}] [aria-haspopup=listbox]", has_text="All").wait_for(timeout=10000)
     assert not tab.problems
+
+
+def test_a_card_says_0_when_nothing_is_left(tab, base):
+    """ShopeePay has no change and no campaign in the log. Both pages share the filter on the platform."""
+    tab.goto(f"{base}/report/")
+    tab.locator("[data-visual-id=a_p] [aria-haspopup=listbox]").click(timeout=60000)
+    tab.locator("[data-visual-id=a_p] input[type=search]").fill("Shopee")
+    press(tab, tab.locator("[data-visual-id=a_p] [role=option]", has_text="ShopeePay"))
+    for name, cards in (("What changed", 3), ("Campaign calendar", 2)):
+        tab.get_by_role("tab", name=name).click()
+        for i in range(cards):
+            number = tab.locator("[data-testid=visual-card]").nth(i).locator(".truncate, .line-clamp-2").first
+            sync.expect(number).to_have_text("0", timeout=20000)
+    assert not tab.problems

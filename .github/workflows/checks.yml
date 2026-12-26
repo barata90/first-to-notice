@@ -22,3 +22,8 @@ jobs:
       - run: npm ci
       - run: npm run build
       - run: npm test
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - name: Every filter of the dashboard, with the mouse alone
+        working-directory: .
+        run: pip install -q pytest playwright && pytest -q tests/test_dashboard.py
